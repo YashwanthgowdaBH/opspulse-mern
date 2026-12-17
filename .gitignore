@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+server/.env
+client/.env
+.env.local
+
+# Build outputs
+client/dist/
+dist/
+build/
+
+# Logs & temporary data
+*.log
+npm-debug.log*
+.tmp-mongo-test/
+.tmp-mongo-data/
+coverage/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
